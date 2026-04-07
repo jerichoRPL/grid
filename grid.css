@@ -1,0 +1,46 @@
+@media only screen and (min-width: 768px){
+
+    .container{
+        display: grid;
+        grid-template-columns:
+        repeat(3,400px);/* ukuran dan rpat berfungsi sbagai jalan pintas ketika ingin membuat grid yang sama ukuran */
+        grid-template-rows: repeat(6,400px);
+        /* jarak antar grid */
+        gap: 20px; 
+        
+    }
+    .item{
+        background-color: lightblue;
+        border: 1px solid black;
+        
+    }
+}
+/* Mobile (default) */
+@media  only screen and(max-width:600px) {
+    .container{
+        display: grid;
+        grid-template-columns: 1fr; /* 1 kolom */
+        grid-template-rows: repeat(12, 400px); /* 12 baris */
+        gap: 20px;
+    }
+    
+    .item{
+        background-color: lightblue;
+        border: 1px solid black;
+    }
+    
+}
+
+
+/* Tablet */
+@media only screen and (min-width: 768px){
+    .container{
+        display: grid;
+        grid-template-columns: repeat(3, 400px);
+        /* ukuran dan rpat berfungsi sebagai jalan pintas ketika ingin membuat grid yang sama ukuran */
+        grid-template-rows: repeat(6, 400px);
+        /* jarak antar grid */
+        gap: 20px;
+    }
+}
+
